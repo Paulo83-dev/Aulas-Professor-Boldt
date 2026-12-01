@@ -6,8 +6,8 @@ Este arquivo é a memória de estado persistente do processo de enriquecimento d
 
 ## 📈 Resumo Geral
 * **Total de Cadernos**: 42 (21 anteriores + 21 novos do repositório upstream)
-* **Concluídos**: 36 / 42 (85.7%)
-* **Status Atual**: Lotes 1 a 10 concluídos com sucesso! Próximo da fila: Lote 11 (Mecanismos de Self-Attention).
+* **Concluídos**: 42 / 42 (100%)
+* **Status Atual**: Todos os 12 lotes (42 cadernos) concluídos com sucesso! 🎉
 
 ---
 
@@ -110,17 +110,17 @@ Este arquivo é a memória de estado persistente do processo de enriquecimento d
 ---
 
 ### 📦 Lote 11: A Era da Atenção (Mecanismos de Self-Attention)
-| ID | Arquivo | Células Atuais | Status | Tópico Pedagógico Principal |
+| ID | Arquivo | Células Finais | Status | Tópico Pedagógico Principal |
 | :---: | :--- | :---: | :---: | :--- |
-| 37 | `aula11a_Simplified_self_attention.ipynb` | Bruto: 31 (18 MD, 13 Code) | ⏳ Próximo | Mecanismo básico de auto-atenção (Self-Attention) simplificado |
-| 38 | `aula11b_self_attention_mechanism_with_trainable_weights.ipynb` | Bruto: 21 (7 MD, 14 Code) | ⏳ Na fila | Self-Attention com pesos treináveis ($Q, K, V$) |
-| 39 | `aula11c_Causal_attention.ipynb` | Bruto: 23 (8 MD, 15 Code) | ⏳ Na fila | Atenção Causal mascarada (estilo GPT / autoregressivo) |
-| 40 | `aula11d_Multi_head_attention.ipynb` | Bruto: 13 (4 MD, 9 Code) | ⏳ Na fila | Atenção com Múltiplas Cabeças (*Multi-Head Attention*) |
+| 37 | `aula11a_Simplified_self_attention.ipynb` | 37 (25 MD, 12 Code) | ✅ Concluído | Mecanismo básico de auto-atenção (Self-Attention) simplificado em NumPy |
+| 38 | `aula11b_self_attention_mechanism_with_trainable_weights.ipynb` | 32 (18 MD, 14 Code) | ✅ Concluído | Self-Attention com pesos treináveis ($Q, K, V$) e Scaled Dot-Product em PyTorch |
+| 39 | `aula11c_Causal_attention.ipynb` | 31 (16 MD, 15 Code) | ✅ Concluído | Atenção Causal mascarada (estilo GPT / autoregressivo) com Dropout |
+| 40 | `aula11d_Multi_head_attention.ipynb` | 19 (10 MD, 9 Code) | ✅ Concluído | Atenção com Múltiplas Cabeças (*Multi-Head Attention* - MHA) vetorizada |
 
 ---
 
 ### 📦 Lote 12: Transformers & Deep Learning Moderno (Hugging Face)
-| ID | Arquivo | Células Atuais | Status | Tópico Pedagógico Principal |
+| ID | Arquivo | Células Finais | Status | Tópico Pedagógico Principal |
 | :---: | :--- | :---: | :---: | :--- |
-| 41 | `aula12a_transformer.ipynb` | Bruto: 18 (8 MD, 10 Code) | ⏳ Na fila | Arquitetura Transformer completa (*Attention Is All You Need*) |
-| 42 | `aula12c_huggingface.ipynb` | Bruto: 9 (1 MD, 8 Code) | ⏳ Na fila | Ecossistema Hugging Face (`transformers`, pipelines e modelos) |
+| 41 | `aula12a_transformer.ipynb` | 28 (18 MD, 10 Code) | ✅ Concluído | Arquitetura Transformer completa e bloco Encoder (*Attention Is All You Need*) |
+| 42 | `aula12c_huggingface.ipynb` | 18 (10 MD, 8 Code) | ✅ Concluído | Ecossistema Hugging Face (`transformers`, pipelines e DistilBERT no IMDB) |
